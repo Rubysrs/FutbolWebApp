@@ -1,0 +1,22 @@
+{
+    "install": [
+        {
+            "hash": "qvVGgeaeLmhKEiEAeOT0iUAl3fPt5mYvZrCR0VdcuJc=",
+            "origin": "AppHtml/WebUI/df-min.js.map"
+        },
+        {
+            "hash": "IcBoAwfrLVK3zqlYAmpqFJvllIJSwFnJxxyJ0XIUb5c=",
+            "origin": "AppHtml/WebUI/df-debug.js"
+        },
+        {
+            "hash": "FRuQS+MmsfSlzjV7JdxNUJjZZ+Go6uHArdcH75Yrj7o=",
+            "origin": "AppHtml/WebUI/system.css"
+        },
+        {
+            "hash": "3ga/EUv+T3xKJI9rP8I7licg5eWXP3isZpTq3yy/oVI=",
+            "origin": "AppHtml/WebUI/df-min.js"
+        }
+    ],
+    "upstream": "https://packages.dataflex.dev/api/v1/packages/DataFlex-dev/Web%20UI",
+    "version": 1
+}
